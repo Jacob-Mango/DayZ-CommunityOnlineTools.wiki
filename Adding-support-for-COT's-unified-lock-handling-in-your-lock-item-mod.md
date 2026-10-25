@@ -28,7 +28,7 @@ class MyLock: ItemBase
 		return m_MyLock_Code;
 	}
 
-	void MyLock_SetLocked( bool locked )
+	bool MyLock_SetLocked( bool locked )
 	{
 		if ( !m_MyLock_Code )
 			return false;
@@ -38,7 +38,7 @@ class MyLock: ItemBase
 		return true;
 	}
 
-	void MyLock_IsLocked()
+	bool MyLock_IsLocked()
 	{
 		return m_MyLock_IsLocked;
 	}
